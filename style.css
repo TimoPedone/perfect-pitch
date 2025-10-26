@@ -1,0 +1,69 @@
+/* CSS for basic styling */
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 30px 50px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#playNoteBtn {
+    background-color: #4CAF50;
+    /* Green */
+    color: white;
+}
+
+#playNoteBtn:hover {
+    background-color: #45a049;
+}
+
+#revealBtn {
+    background-color: #2196F3;
+    /* Blue */
+    color: white;
+}
+
+#revealBtn:hover {
+    background-color: #0b7dda;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    min-height: 30px;
+    /* Reserve space */
+}
+
+.hidden {
+    /* Use visibility: hidden to hide but keep the space reserved, 
+       or display: none to hide completely (I'll use visibility here to prevent layout shift) */
+    visibility: hidden;
+}
